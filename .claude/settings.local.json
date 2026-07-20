@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pkill -f \"ProjectBackend.dll\")",
+      "Bash(pkill -f \"dotnet run\")",
+      "Read(//private/tmp/**)",
+      "Bash(dotnet build *)",
+      "Bash(dotnet new *)",
+      "Bash(dotnet sln *)",
+      "Bash(curl -s -w \"\\\\nHTTP статус: %{http_code}\\\\n\" -X POST http://localhost:5080/api/cad/analyze -F \"file=@test.dxf\")",
+      "Bash(curl -s -o /dev/null -w \"swagger.json статус: %{http_code}\\\\n\" http://localhost:5080/swagger/v1/swagger.json)",
+      "WebSearch",
+      "Bash(DXF_FILE=__TRACKED_VAR__/test_circle.dxf OUTPUT_FILE=/tmp/cad_circle_test.json /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd analyze_dxf.py)",
+      "Bash(curl -s -X POST http://localhost:5080/api/cad/analyze -F \"file=@test_circle.dxf\")"
+    ]
+  }
+}
