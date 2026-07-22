@@ -1,0 +1,12 @@
+# .NET build çıktıları
+bin/
+obj/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# IDE / OS
+.vs/
+*.user
+.DS_Store
